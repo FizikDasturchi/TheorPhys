@@ -608,7 +608,7 @@
   /* ---------- News (newest first is applied automatically) ---------- */
   var NEWS = [    
     {
-  date: '2026-11-15',
+  date: '2026-11-30',
   title: L(
     'Our team member Odil Yunusov wins a grant',
     'Наш коллега Одил Юнусов получил грант',
