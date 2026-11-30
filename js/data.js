@@ -606,7 +606,21 @@
   ];
 
   /* ---------- News (newest first is applied automatically) ---------- */
-  var NEWS = [
+  var NEWS = [    
+    {
+  date: '2026-11-15',
+  title: L(
+    'Our team member Odil Yunusov wins a grant',
+    'Наш коллега Одил Юнусов получил грант',
+    "Jamoamiz a’zosi Odil Yunusov grant yutib oldi"
+  ),
+  text: L(
+    'We are pleased to announce that our team member Odil Yunusov has won a grant worth 200,000 CNY! Congratulations on this achievement. We wish him continued success and many more accomplishments. 🎉',
+    'Рады сообщить, что наш коллега Одил Юнусов получил грант в размере 200 000 юаней! Поздравляем его с этим достижением и желаем дальнейших успехов и новых побед. 🎉',
+    "Jamoamiz a’zosi Odil Yunusov 200 000 CNY miqdoridagi grantni yutib oldi! Uni ushbu yutug‘i bilan tabriklaymiz va kelgusidagi faoliyatida davomli muvaffaqiyatlar tilaymiz. 🎉"
+  )
+},
+
     { date: '2026-11-15',
       title: L('Group website goes live', 'Сайт группы запущен', "Guruh veb-sayti ishga tushdi"),
       text: L('People, publications, video lectures and a reading list for new students are now in one place, in three languages.',
