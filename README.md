@@ -217,3 +217,10 @@ showing it on other sites).
 
 ## Home page
 The card "Video lectures" shows the cover of the first lecture (from YouTube, with a fallback to the dark poster). With `embedVideos: false` no image is requested.
+
+## Security (flood protection)
+- Apps Script cannot see the visitor's IP address, so a per-IP limit is impossible there. The backend instead limits each account to 20 requests per 3 seconds
+  (file-upload steps are not counted, so uploads stay as fast as before), limits all sign-in / sign-up requests together, rejects malformed or oversized requests before touching the spreadsheet,
+  and caches the public `about` text for 5 minutes. Signed-in users keep working while an attack is going on; the worst case is that new sign-ins wait a little ("Server band").
+- For real per-IP blocking, put Cloudflare (free plan) in front of the domain and a Cloudflare Worker in front of the Apps Script address.
+- Optional: run `tozalash` once a week (Triggers) to delete expired sessions.

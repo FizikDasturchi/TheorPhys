@@ -90,7 +90,7 @@
     [/^auth$/, 'm.errAuth'], [/^Ism yoki parol/, 'm.errCreds'], [/^Ko'p urinish/, 'm.errTries'],
     [/^Bunday a'zo bor/, 'm.errExists'], [/^Parol kamida/, 'm.errPass'], [/^Ism va familiyani/, 'm.errName'],
     [/^Juda ko'p urinish/, 'm.errReg'], [/^Faqat adminlar|^Ruxsat yo'q/, 'm.errPerm'],
-    [/^Fayl PDF emas/, 'm.errNotPdf'], [/^Fayl juda katta/, 'm.errBig'], [/^Havola noto'g'ri/, 'm.pl.bad'], [/^Bu allaqachon/, 'm.pl.dup']
+    [/^Fayl PDF emas/, 'm.errNotPdf'], [/^Fayl juda katta/, 'm.errBig'], [/^Havola noto'g'ri/, 'm.pl.bad'], [/^Bu allaqachon/, 'm.pl.dup'], [/^Server band/, 'm.errBusy']
   ];
   function mapErr(msg) {
     for (var i = 0; i < ERRMAP.length; i++) if (ERRMAP[i][0].test(msg)) return ui(ERRMAP[i][1]);

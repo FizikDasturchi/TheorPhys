@@ -226,6 +226,7 @@
     "m.errExists": L("An account with this name already exists.", "Аккаунт с таким именем уже существует.", "Bunday ismli hisob allaqachon bor."),
     "m.errPass": L("The password must have at least 6 characters.", "Пароль должен содержать не менее 6 символов.", "Parol kamida 6 belgidan iborat bo'lishi kerak."),
     "m.errName": L("Enter your first and last name.", "Введите имя и фамилию.", "Ism va familiyangizni kiriting."),
+    "m.errBusy": L("The server is busy. Try again in a moment.", "Сервер занят. Повторите чуть позже.", "Server band. Birozdan so'ng qayta urining."),
     "m.errReg": L("Too many sign-ups right now. Try again later.", "Сейчас слишком много регистраций. Повторите позже.", "Hozir ro'yxatdan o'tish juda ko'p. Keyinroq urinib ko'ring."),
     "m.errAuth": L("Your session has ended. Please sign in again.", "Сеанс завершён. Войдите снова.", "Seans tugadi. Qayta kiring."),
     "m.errPerm": L("You do not have permission for this.", "Нет прав на это действие.", "Buning uchun ruxsat yo'q."),
